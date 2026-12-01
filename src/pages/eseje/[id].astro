@@ -31,8 +31,7 @@ const fmt = new Intl.DateTimeFormat('pl-PL', { dateStyle: 'long', timeZone: 'Eur
       <p>{zapowiedz.akapit}</p>
       {zapowiedz.oCzym && <p><em>{zapowiedz.oCzym}</em></p>}
       <aside class="callout">
-        <p>Pełny esej z przypisami ukaże się {zapowiedz.premiera ? <strong>{fmt.format(zapowiedz.premiera)}</strong> : 'wkrótce'}. Subskrybenci newslettera „Przekomponowanie” dostaną go jako pierwsi, o 7:00 rano.</p>
-      </aside>
+        <p>Jeżeli chcesz przeczytać cały esej, prześlij informację na adres <a href="mailto:biuro@robertbembnista.pl">biuro@robertbembnista.pl</a>.</p>      </aside>
     </>
   ) : (
     <Content />
