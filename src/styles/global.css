@@ -211,3 +211,6 @@ h1 { font-weight: 800; line-height: 1.1; }
 @media (min-width: 40rem) { .book-card .cover { width: 9rem; margin-right: 1.75rem; } }
 .portrait-side { float: right; width: 15rem; max-width: 45%; margin: 0.3rem 0 1rem 1.5rem; }
 .book-illustration { display: block; width: 24rem; max-width: 100%; height: auto; margin: 2rem auto; }
+.essay-figure { margin: 2rem 0; }
+.essay-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.essay-figure figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
